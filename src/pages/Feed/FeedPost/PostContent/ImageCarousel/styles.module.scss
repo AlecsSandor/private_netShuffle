@@ -1,0 +1,103 @@
+// .Wrapper {
+//   width: 100%;
+// }
+
+// .Carousel {
+//   display: flex;
+//   overflow-x: auto;
+//   scroll-snap-type: x mandatory;
+//   -webkit-overflow-scrolling: touch;
+//   scrollbar-width: none;
+//   gap: 16px;
+
+//   &::-webkit-scrollbar {
+//     display: none;
+//   }
+// }
+
+// .Slide {
+//   flex: 0 0 100%;
+//   scroll-snap-align: center;
+//   border-radius: 14px;
+//   overflow: hidden;
+
+//   img {
+//     width: 100%;
+//     height: 320px;
+//     object-fit: cover;
+//     display: block;
+//   }
+// }
+
+// @media (min-width: 768px) {
+//   .Slide img {
+//     height: 420px;
+//   }
+// }
+
+// /* Indicators */
+
+// .Indicators {
+//   display: flex;
+//   justify-content: center;
+//   gap: 6px;
+//   margin-top: 10px;
+
+//   span {
+//     width: 6px;
+//     height: 6px;
+//     border-radius: 50%;
+//     background: #555;
+//     opacity: 0.4;
+//   }
+// }
+
+// .Active {
+//   opacity: 1 !important;
+//   background: #fff !important;
+// }
+
+
+
+.Wrapper {
+  width: 100%;
+  overflow: hidden; /* hide overflow beyond the peek */
+}
+
+.Carousel {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-left: 16px; /* optional padding to show first slide nicely */
+
+  /* hide scrollbar but keep scroll */
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.Slide {
+  flex: 0 0 85%; /* slide takes 85% of container width */
+  scroll-snap-align: start;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: grab;
+
+  img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+    display: block;
+    border-radius: 14px;
+  }
+}
+
+@media (min-width: 768px) {
+  .Slide img {
+    max-height: 420px;
+  }
+}

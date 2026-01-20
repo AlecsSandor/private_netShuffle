@@ -1,0 +1,116 @@
+.form-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+
+  &__label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &-text {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: hsl(var(--foreground));
+    }
+
+    &-action {
+      font-size: 0.8125rem;
+      color: hsl(var(--muted-foreground));
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.15s ease;
+      background: none;
+
+      &:hover {
+        color: hsl(var(--foreground));
+      }
+    }
+  }
+
+  &__wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  &__field {
+    width: 100%;
+    padding: 0.675rem 1.5rem;
+    background: hsl(var(--input-bg));
+    border: 2px solid hsl(var(--input-border));
+    border-radius: 1rem;
+    font-size: 0.9375rem;
+    color: white;
+
+    &::placeholder {
+      color: hsl(var(--muted-foreground));
+    }
+
+    &:focus {
+      outline: none;
+      border-color: hsl(var(--input-focus));
+      box-shadow: 0 0 0 2px hsl(var(--ring) / 0.2);
+    }
+
+    &--with-action {
+      padding-right: 3rem;
+    }
+
+    &--error {
+      border-color: rgba(255, 0, 0, 0.408);
+    }
+  }
+
+  &__action {
+    position: absolute;
+    right: 1rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: hsl(var(--muted-foreground));
+    transition: color 0.15s ease;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    &:hover {
+      color: hsl(var(--foreground));
+    }
+
+    &:active {
+      color: hsl(var(--input-focus));
+    }
+  }
+
+  .form-input__error {
+    position: absolute;
+    top: 5rem;
+    z-index: 10;
+
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.625rem 1rem;
+    background: hsl(0 0% 96%);
+    border-radius: 8px;
+
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+
+    animation: formInputErrorIn 0.3s ease forwards;
+
+    &-text {
+      font-size: 0.8125rem;
+    }
+  }
+
+  @keyframes formInputErrorIn {
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}

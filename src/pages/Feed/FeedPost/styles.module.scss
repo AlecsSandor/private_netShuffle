@@ -1,0 +1,154 @@
+.FeedPost {
+  //padding: 0 24px;
+  //margin-bottom: 24px;
+}
+
+/* Card */
+
+.Card {
+  //background: #181818;
+  padding: 5px;
+  border-radius: 16px;
+  //border: 1.5px solid #272727;
+  //box-shadow: 0 4px 4px rgba(0, 0, 0, 0.4);
+  transition: all 200ms ease;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  &:hover {
+    background: #121212;
+  }
+}
+
+.headerWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Time */
+
+.postTimeWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  //padding: 5px;
+  //background-color: #303030;
+  border-radius: 50px;
+}
+
+.postTime {
+  font-size: 12px;
+  font-weight: 400;
+  color: #919191;
+  padding-right: 4px;
+}
+
+/* Source */
+
+.postSourceWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+  border: 1px solid #313131;
+  background: rgb(20,20,20);
+  border-radius: 50px;
+}
+
+.siteFav {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.postSource {
+  font-size: 12px;
+  font-weight: 600;
+  color: #d5d5d5;
+  padding-right: 4px;
+
+  max-width: 120px;      /* choose width */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+}
+
+/* Body */
+
+.Body {
+  font-size: 14px;
+  color: #111111;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Media */
+
+.Media {
+  border-radius: 12px;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+}
+
+/* Attachments */
+
+.Attachments {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 20px;
+}
+
+.AttachmentsHeader {
+  margin-bottom: 12px;
+}
+
+.AttachmentsTitle {
+  font-size: 14px;
+  color: #666666;
+}
+
+/* Files */
+
+.Files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.File {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: #f3f3f3;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #111111;
+  transition: background 0.15s ease;
+  cursor: pointer;
+
+  &:hover {
+    background: #e8e8e8;
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+    color: #888888;
+  }
+}
